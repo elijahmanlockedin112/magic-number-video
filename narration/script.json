@@ -1,0 +1,34 @@
+[
+  {
+    "id": "hook",
+    "text": "In nineteen ninety-nine, id Software shipped Quake Three Arena. Buried in its math library sat this constant, and a comment that explained nothing at all."
+  },
+  {
+    "id": "why",
+    "text": "To light a three-D world, every surface normal has to be scaled to a length of exactly one. That means dividing by a square root. Millions of times, every single frame."
+  },
+  {
+    "id": "cost",
+    "text": "And on the hardware of that era, square root and division were the slowest instructions in the box. Integer math, by comparison, was practically free."
+  },
+  {
+    "id": "code",
+    "text": "So they didn't compute a square root at all. They reinterpreted the float's bits as an integer, shifted it right by one, and subtracted the result from a magic constant."
+  },
+  {
+    "id": "bits",
+    "text": "Here is why that works. A float stores an exponent and a mantissa. The exponent is the whole part of its base-two logarithm, and the mantissa approximates the fraction. Read those same bits as an integer, and the logarithm is already sitting there. For free."
+  },
+  {
+    "id": "magic",
+    "text": "And in logarithm space, an inverse square root is trivial. Negate it, then halve it. Halving is a right shift. Negating is a subtraction. The magic constant is simply the offset that makes both of them line up."
+  },
+  {
+    "id": "newton",
+    "text": "That first guess is off by at most three point four percent. One round of Newton-Raphson pulls it under zero point two, and they stopped right there. Nobody has ever noticed a fifth of a percent on a specular highlight."
+  },
+  {
+    "id": "outro",
+    "text": "The trail runs back through Silicon Graphics to the nineteen eighties, and nobody is certain who wrote it first. By the time anyone thought to ask, it had already rendered a few billion frames."
+  }
+]

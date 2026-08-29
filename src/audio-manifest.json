@@ -1,0 +1,42 @@
+{
+  "hook": {
+    "file": "audio/hook.wav",
+    "durationInFrames": 355,
+    "seconds": 11.81
+  },
+  "why": {
+    "file": "audio/why.wav",
+    "durationInFrames": 442,
+    "seconds": 14.73
+  },
+  "cost": {
+    "file": "audio/cost.wav",
+    "durationInFrames": 344,
+    "seconds": 11.45
+  },
+  "code": {
+    "file": "audio/code.wav",
+    "durationInFrames": 370,
+    "seconds": 12.33
+  },
+  "bits": {
+    "file": "audio/bits.wav",
+    "durationInFrames": 646,
+    "seconds": 21.53
+  },
+  "magic": {
+    "file": "audio/magic.wav",
+    "durationInFrames": 546,
+    "seconds": 18.17
+  },
+  "newton": {
+    "file": "audio/newton.wav",
+    "durationInFrames": 538,
+    "seconds": 17.9
+  },
+  "outro": {
+    "file": "audio/outro.wav",
+    "durationInFrames": 410,
+    "seconds": 13.65
+  }
+}
